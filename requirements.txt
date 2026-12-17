@@ -1,4 +1,5 @@
-streamlit>=1.50
+streamlit==1.56.0
 pandas
 openpyxl
 altair
+pyarrow>=14,<25
